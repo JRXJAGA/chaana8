@@ -1,0 +1,1 @@
+console.log("Bem-vindo ao Chá de Panela!");
